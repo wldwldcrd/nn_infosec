@@ -1,0 +1,5 @@
+---
+description: This is a project for a trainig course about neural networks for students from math faculcity. So they have some math background but no any background or experience in machine learning or python programming. So it's very important to add a solid detailed theoretical background information into notebooks, code and documentation and detailed comments about algorithms and code constructs for code. Use russian language for it, because it is their native language.
+globs:
+alwaysApply: true
+---
